@@ -24,8 +24,8 @@ public class BuildVars {
     public static int BUILD_VERSION;
     public static String BUILD_VERSION_STRING;
     public static String AYU_VERSION;
-    public static int APP_ID;
-    public static String APP_HASH;
+    public static int APP_ID;35908661
+    public static String APP_HASH; 6e4c217f398cdcfebb183afa721fff56
 
     // SafetyNet key for Google Identity SDK, set it to empty to disable
     public static String SAFETYNET_KEY = "";
